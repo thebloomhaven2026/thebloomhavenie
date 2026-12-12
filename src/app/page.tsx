@@ -130,7 +130,7 @@ export default function Home() {
       </section>
 
       <footer className="site-footer">
-        <div className="footer-brand"><a className="footer-wordmark" href="#top" aria-label="The Bloom Haven home"><Sprout size={19} aria-hidden="true" /><strong>THE BLOOM HAVEN</strong><span>BOTANICAL LIVING</span></a><p>Bring a little nature into your everyday.</p></div>
+        <div className="footer-brand"><a href="#top" aria-label="The Bloom Haven home"><img src="/logo/brand-logo.png" alt="The Bloom Haven — Botanical Living" /></a><p>Bring a little nature into your everyday.</p></div>
         <div className="footer-links">
           <div><span className="eyebrow">EXPLORE</span><a href="#shop">Terrariums</a><a href="#story">Our story</a><a href="#care">Terrarium care</a></div>
           <div><span className="eyebrow">SAY HELLO</span><a href="https://www.instagram.com/thebloomhaven.ie/" target="_blank" rel="noreferrer">Instagram</a><a href={email}>Email us</a><span>Limerick, Ireland</span></div>
