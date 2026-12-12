@@ -8,14 +8,7 @@
 .brand-lockup img{display:block;width:145px;height:82px;object-fit:contain;mix-blend-mode:multiply}.footer-brand img{display:block;width:155px;height:auto;object-fit:contain;mix-blend-mode:multiply}@media(max-width:800px){.brand-lockup img{width:125px;height:72px}}@media(max-width:520px){.brand-lockup img{width:112px;height:66px}}
 
 /* Terrarium gallery and responsive storefront refinements */
-.brand-lockup{display:grid;grid-template-columns:24px auto;grid-template-rows:auto auto;column-gap:8px;row-gap:2px;align-items:center}
-.brand-lockup .brand-mark{grid-row:1/3;color:#71806e}
-.brand-lockup .brand-name{font-size:18px;letter-spacing:.11em}
-.brand-lockup .brand-subtitle{font-size:7px;letter-spacing:.3em}
-.footer-wordmark{display:grid;grid-template-columns:23px auto;grid-template-rows:auto auto;column-gap:8px;align-items:center;color:var(--green)}
-.footer-wordmark svg{grid-row:1/3;color:#71806e}
-.footer-wordmark strong{font-family:'Playfair Display',serif;font-size:17px;letter-spacing:.1em;font-weight:500}
-.footer-wordmark span{font-size:7px;letter-spacing:.3em}
+.brand-lockup{display:flex;flex-direction:column;align-items:center;gap:4px}
 .product-card{min-width:0}
 .product-image{overflow:hidden}
 .product-photo{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
@@ -52,5 +45,4 @@
  .product-enquire{font-size:8px;gap:7px}
  .brand-lockup .brand-name{font-size:14px;letter-spacing:.09em}
  .brand-lockup .brand-subtitle{font-size:6px;letter-spacing:.24em}
- .footer-wordmark strong{font-size:15px}
 }

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Instagram, Mail, Menu, Sprout, X } from "lucide-react";
+import { Instagram, Mail, Menu, X } from "lucide-react";
 
 export function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -14,9 +14,7 @@ export function SiteHeader() {
         <a href="#shop" onClick={closeMenu}>Terrariums</a><a href="#story" onClick={closeMenu}>Our story</a><a href="#care" onClick={closeMenu}>Care</a><a href="#contact" onClick={closeMenu}>Contact</a>
       </nav>
       <a className="brand-lockup" href="#top" aria-label="The Bloom Haven home" onClick={closeMenu}>
-        <Sprout className="brand-mark" size={20} aria-hidden="true" />
-        <span className="brand-name">THE BLOOM HAVEN</span>
-        <span className="brand-subtitle">BOTANICAL LIVING</span>
+        <img src="/logo/brand-logo.png" alt="The Bloom Haven — Botanical Living" />
       </a>
       <div className="header-actions">
         <a className="icon-button" href="https://www.instagram.com/thebloomhaven.ie/" target="_blank" rel="noreferrer" aria-label="Instagram"><Instagram size={20}/></a>
